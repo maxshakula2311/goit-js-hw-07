@@ -1,0 +1,10 @@
+.gallery {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    row-gap: 40px;
+    flex-wrap: wrap;
+    padding: 0;
+    max-width: 1000px;
+    margin: 0 auto;
+}
